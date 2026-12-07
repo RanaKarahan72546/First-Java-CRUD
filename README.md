@@ -87,7 +87,7 @@ with English labels, the student ID and correctly encoded search links.
 - Eyup's original layout commit: https://github.com/RanaKarahan72546/First-Java-CRUD/commit/1cff72cb343af7edc05bc1327a7a4e1ff83bec3b
 - Eyup's README commit: https://github.com/RanaKarahan72546/First-Java-CRUD/commit/2cd18ca2fbbeaf26fe41f26ab6ffe64ac5c3782f
 - Incoming partner Pull Request: pending.
-- Outgoing Pull Request to the partner: pending.
+- Outgoing Pull Request by Rana (72546): [PR #1](https://github.com/EyupEnsarDemirel74062/First-Java-CRUD/pull/1), opened as a draft on 7 December 2026. It restores the partner application's HTTP entry point and awaits Eyup's review and merge. The partner's original CRUD and restart-persistence test passed with the proposed change.
 
 The existing direct commits document contributions, but do not replace the
 assignment's requirement for two actual reviewed and merged Pull Requests.
