@@ -2,6 +2,8 @@
 Run after compilation: python3 test_crud.py
 """
 import pathlib
+import html
+import re
 import subprocess
 import tempfile
 import time
@@ -51,7 +53,7 @@ with tempfile.TemporaryDirectory() as directory:
     file = pathlib.Path(directory) / 'customers.csv'
     server = start(file)
     try:
-        assert 'Alex Green' in request()[1]
+        assert 'Alex Green' in ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', request()[1])).split())
         data = dict(id=0, firstName='Zoë', lastName='O\'Neil, "West"', email='zoe@example.com')
         assert request('/save', data)[0] == 200
         assert 'Zoë' in request('/?q=zo')[1]

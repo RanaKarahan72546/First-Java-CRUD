@@ -77,8 +77,22 @@ The owner reviews and merges it, keeping both contributors in the history.
 Real application screenshots, startup-console screenshots and the final GitHub
 history screenshot belong in `doc/`. See `doc/README.md` for the evidence checklist.
 
-Pair-work status: **not completed yet**. A partner commit or merged pull request
-has not been added to this repository yet.
+## Verified collaboration and maintenance status
+
+The history contains real commits from both students. Eyup committed the layout
+proposal and a README update on 19 October 2026. Rana restored the HTTP server
+entry point on 7 December 2026 and placed that layout in `CustomerView.java`,
+with English labels, the student ID and correctly encoded search links.
+
+- Eyup's original layout commit: https://github.com/RanaKarahan72546/First-Java-CRUD/commit/1cff72cb343af7edc05bc1327a7a4e1ff83bec3b
+- Eyup's README commit: https://github.com/RanaKarahan72546/First-Java-CRUD/commit/2cd18ca2fbbeaf26fe41f26ab6ffe64ac5c3782f
+- Incoming partner Pull Request: pending.
+- Outgoing Pull Request to the partner: pending.
+
+The existing direct commits document contributions, but do not replace the
+assignment's requirement for two actual reviewed and merged Pull Requests.
+The runtime checks and persistence test passed on 7 December 2026; see
+[verification](doc/VERIFICATION.md). AI assisted the maintenance and verification.
 
 The teacher's Platon instructions say to submit **only the public repository
 link**, using **Online text submission**. Do not upload the screenshots separately.
